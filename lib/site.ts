@@ -28,6 +28,10 @@ export const projects: Project[] = [
 const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1920`;
 // Free Pexels stock photos. A JPG of the same name in public/images replaces each one.
 export const stock = { hero: px(5650548), music: px(7586140), scoring: px(1668899) };
+export const soundcloud = {
+  playlist: "https://soundcloud.com/seattleopera",
+  placeholder: true,
+};
 // SCORING: stand-ins until his film channel is ready. Replace the link and videos, then set placeholder to false.
 export const scoring = {
   placeholder: true,
